@@ -1,0 +1,15 @@
+{
+    "name": "shafi/php-framework",
+    "autoload": {
+        "psr-4": {
+            "app\\": "./"
+        }
+    },
+    "authors": [
+        {
+            "name": "shafi",
+            "email": "shafimiya7679@gmail.com"
+        }
+    ],
+    "require": {}
+}
